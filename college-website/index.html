@@ -1,0 +1,151 @@
+
+<html>
+<head>
+  <title>Andhra University - Home</title>
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('college.jpg') no-repeat center center fixed , linear-gradient( #1c92d2, #f2fcfe);
+      background-size:contain;
+      color: #333;
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      background-color: #003366;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center; 
+       flex-wrap: wrap;
+    }
+
+    .navbar-brand {
+      color: white;
+    }
+
+    .navbar-brand h2 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+
+    .navbar-brand .tagline {
+      font-size: 0.85em;
+      color: #ccc;
+    }
+
+    .navbar-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .navbar-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-links li a:hover {
+      color: #ffcc00;
+    }
+
+    .home-header {
+      text-align: center;
+      margin-top: 100px;
+      animation: slideDown 1s ease-in-out;
+    }
+
+    .home-header h1 {
+      font-size: 3em;
+      color: #003366;
+    }
+
+    .home-header p {
+      font-size: 1.2em;
+      color: #444;
+      margin-top: 10px;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    /* Animations */
+    @keyframes slideDown {
+      0% { transform: translateY(-100px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .navbar-links {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+      }
+
+      .navbar-brand {
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <h2>🎓 Andhra University</h2>
+      <p class="tagline">Empowering minds, transforming futures..!!</p>
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html"><img src="https://img.icons8.com/color/48/home--v1.png" alt="Home" /> Home</a></li>
+      <li><a href="about.html"><img src="https://img.icons8.com/color/48/info--v1.png" alt="About" /> About</a></li>
+      <li><a href="admin.html"><img src="https://img.icons8.com/color/48/administrator-male.png" alt="Admin" />Admin</a></li>
+      <li><a href="services.html"><img src="https://img.icons8.com/color/48/services--v1.png" alt="Services" /> Services</a></li>
+      <li><a href="placements.html"><img src="https://img.icons8.com/color/48/contacts.png" alt="placements" /> Placements</a></li>
+      <li><a href="contact.html"><img src="https://img.icons8.com/color/48/contacts.png" alt="Contact" /> Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Header -->
+  <!-- <header class="home-header">
+    <h1>Welcome to Andhra University</h1>
+    <p>A Legacy of Excellence Since 1926. Empowering minds, transforming futures..!!</p>
+  </header> -->
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Andhra University. Designed with ❤️ by Lavanya</p>
+  </footer>
+
+</body>
+</html>

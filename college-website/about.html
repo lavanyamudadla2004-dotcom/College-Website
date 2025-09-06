@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - Andhra University</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #f6d365, #fda085);
+      color: #333;
+      animation: fadeInAbout 1.2s ease-in-out;
+    }
+
+    .navbar {
+      background-color: #7b2cbf;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .navbar li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .navbar li a:hover {
+      color: #ffea00;
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 100px auto;
+      padding: 20px;
+      background: #ffffffb3;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      animation: slideInAbout 1s ease-out;
+    }
+
+    .about-section h2 {
+      color: #7b2cbf;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .about-section h3 {
+      color: #7b2cbf;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .about-section p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #7b2cbf;
+      color: white;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    /* Animations */
+    @keyframes slideInAbout {
+      0% { transform: translateX(-100%); opacity: 0; }
+      100% { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes fadeInAbout {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      .navbar ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="admin.html"><i class="fas fa-user-tie"></i> Admin</a></li>
+      <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+      <li><a href="placements.html"><i class="fas fa-briefcase"></i> Placements</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="about-section">
+    <h2>About Andhra University</h2>
+    
+    <p>Andhra University College of Engineering for Women (AUCEW) is a constituent college of Andhra University, established in 2010 in Visakhapatnam. It is a self-financed public college and is approved by AICTE. AUCEW offers undergraduate programs (B.Tech) in various engineering disciplines and is known for its focus on women's education in engineering. </p>
+    <p>
+     It offers undergraduate programs in engineering and technology, including Civil Engineering, Computer Science and Systems Engineering, Electrical and Electronics Engineering, Electronics & Communication Engineering, and Mechanical Engineering. The college is approved by AICTE and accredited with NAAC Grade A.
+    </p><ul>
+    <li><b>Key Features:</b></li><br>
+    <li>Established: 2010</li><br>
+    <li>Affiliation: Andhra University</li><br>
+    <li>Approval: AICTE</li><br>
+    <li>Accreditation: NAAC Grade A</li><br>
+    <li>Programs: Offers B.Tech degrees in 8 specializations.</li><br>
+    <li>Location: Visakhapatnam, Andhra Pradesh.</li><br>
+    <li>Infrastructure: Includes well-equipped laboratories, computer labs with internet, a hostel, and playgrounds.</li><br>
+    <li>Placements: AUCEW has a placement cell that facilitates recruitment by various companies. The highest salary package offered in recent years has been around INR 13.4 LPA.</li><br>
+    <li>Admissions: Through AP EAPCET (formerly known as EAMCET) and based on merit in the qualifying examination.</li><br>
+    <li>Fees: The total fee for the B.Tech program is approximately INR 2.54 Lakhs.</li><br>
+    <h3>Why to choose Andhra University ?</h3>
+    <ul>
+      <li><b>Rich heritage</b> with nearly a century of academic influence.</li><br>
+      <li>High <b>accreditation standards</b> and strong national/international students, and research.</li><br>
+      <li><b>Comprehensive facilities </b> for academic, sports, international students and research.</li><br>
+      <li>Reflects excellence in academics, infrastructure, teaching and research.</li><br>
+      <li>Regular recruitment drives and campus placements.</li><br>
+      <li><b>Global Exposure :</b> Facilities for international students with dedicated hostels and meditation halls.</li>
+    </ul>
+    
+  </section>
+
+  <footer>
+    <p>© 2025 Andhra University. Designed with ❤️ by Lavanya</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Andhra University</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right top, #ff9a9e, #fad0c4);
+  color: #333;
+  animation: fadeUp 1s ease;
+}
+
+.navbar {
+  background: #d81b60;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #ffe082;
+}
+
+.contact-section {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: slideInLeft 1s ease;
+}
+
+.contact-section h2 {
+  text-align: center;
+  color: #d81b60;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+.contact-section p {
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.contact-box {
+  background: #fce4ec;
+  border-left: 6px solid #d81b60;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-box i {
+  font-size: 1.8rem;
+  color: #d81b60;
+  margin-right: 10px;
+}
+
+.contact-box h4 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+footer {
+  background: #d81b60;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="admin.html"><i class="fas fa-user-tie"></i> Admin</a></li>
+      <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+      <li><a href="placements.html"><i class="fas fa-briefcase"></i> Placements</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </nav>  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <p>We’re here to assist you. Reach out for any queries, feedback, or support regarding Andhra University.</p><div class="contact-grid">
+  <div class="contact-box">
+    <i class="fas fa-envelope"></i>
+    <h4>Email</h4>
+    <p>andhrauniversity@.edu.in</p>
+  </div>
+  <div class="contact-box">
+    <i class="fas fa-phone"></i>
+    <h4>Phone</h4>
+    <p>+91-1234567890</p>
+  </div>
+  <div class="contact-box">
+    <i class="fas fa-map-marker-alt"></i>
+    <h4>Address</h4>
+    <p><b>Branch 1 : </b>Andhra University,Maddilapalem, Visakhapatnam, Andhra Pradesh, India</p>
+    <p><b>Branch 2 : </b>Andhra University College of engineering for Women(AUCEW),Isukathota, near sivaji palem, Visakhapatnam, Andhra Pradesh, India</p>
+  </div>
+  <div class="contact-box">
+    <i class="fas fa-globe"></i>
+    <h4>Follow Us</h4>
+    <p>Facebook | Twitter | Instagram <b>aucew_official</b></p>
+  </div>
+</div>
+
+  </section>  <footer>
+    <p>© 2025 Andhra University. Designed with ❤️ by Lavanya</p>
+  </footer>
+</body>
+</html>

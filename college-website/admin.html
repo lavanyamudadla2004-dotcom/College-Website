@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Andhra University</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #fbc2eb,#a6c1ee );
+  animation: zoomIn 1s ease-in-out;
+  color: #222;
+}
+
+.navbar {
+  background: blue;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #ffc107;
+}
+
+.admin-container {
+  max-width: 900px;
+  margin: 100px auto;
+  background: #ffffffcc;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: slideInFromRight 1.2s ease;
+}
+
+.admin-container h2 {
+  font-size: 2.2rem;
+  color: #3f51b5;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.admin-list {
+  padding-left: 20px;
+}
+
+.admin-list li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  position: relative;
+}
+
+.admin-list li::before {
+  content: '\2022';
+  color: #3f51b5;
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+footer {
+  background: #283593;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .admin-container {
+    margin: 50px 20px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="admin.html"><i class="fas fa-user-tie"></i> Admin</a></li>
+      <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+      <li><a href="placements.html"><i class="fas fa-briefcase"></i> Placements</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </nav>  <section class="admin-container">
+    <h2>University Administration</h2>
+    <ul class="admin-list">
+      <li><b>Vice Chancellor: Prof. P.V.G.D. Prasad Reddy</b></li><p>The Vice-Chancellor is the academic and administrative leader responsible for overall functioning, policy implementation, academic excellence and development.</p>
+      <li><b>College Principal : Prof. R. Padma Sree</b></li>
+      <li><b>Registrar : </b></li><p>The Registrar is te custodian of university records and manages academic administration. Handles all official correspondence, student admissions, exams and result processing.</p>
+      <li><b>Departments :</b><p>Five major engineering branches Civil,CSE,EEE,ECE and Mechanical, each typically admitting ~60 students per branch</p></li>
+      <li><b>Fee structure :</b><p><b>Annual B.Tech Fee: </b>Approx 62,000/- per branch for self-finance category<br><b>Estimated Total Course Fee : </b>Around 2.4 Lakh over 4 years</p></li>
+      <li><b>Facilities and student support :</b><p><b>Infrastructure : </b>Wi-Fi enabled campus with 4 computer labs<br><b>Library : </b>Various books related to every branch which is available to every student<br><b>Seminar Hall</b></p></li>
+      <li><b>Hostel :</b><p>Secure girl's hostel with mess, safety systems, anti-ragging.</p></li>
+      <li><b>Sports :</b><p>Outdoor games(Tennis,Tennikoit,Badminton,Throwball) and Indoor games.</p></li>
+      <li><b>Placement Cell :</b><p>Provides Placements and guidance to all of the students. Past recruiters include IBM, Wipro,Infosys,Accenture..etc.</p></li>
+    
+    </ul>
+  </section>  <footer>
+    <p>© 2025 Andhra University. Designed with ❤️ by Lavanya</p>
+  </footer>
+</body>
+</html>

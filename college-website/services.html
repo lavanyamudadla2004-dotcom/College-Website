@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Andhra University</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f9f9f9 0%, #cce0ff 100%);
+  color: #2c3e50;
+  animation: fadeInServices 1.5s ease-in;
+}
+
+.navbar {
+  background: #006699;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #ffeb3b;
+}
+
+.services-section {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  animation: zoomInService 1.2s ease;
+}
+
+.service-box {
+  background: #ffffffee;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-10px);
+}
+
+.service-box i {
+  font-size: 2.5rem;
+  color: #006699;
+  margin-bottom: 15px;
+}
+
+.service-box h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.service-box p {
+  font-size: 1rem;
+  color: #555;
+}
+
+footer {
+  background: #006699;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+@keyframes fadeInServices {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes zoomInService {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+      <li><a href="admin.html"><i class="fas fa-user-tie"></i> Admin</a></li>
+      <li><a href="services.html"><i class="fas fa-concierge-bell"></i> Services</a></li>
+      <li><a href="placements.html"><i class="fas fa-briefcase"></i> Placements</a></li>
+      <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+    </ul>
+  </nav>  <section class="services-section">
+    <div class="service-box">
+      <i class="fas fa-book"></i>
+      <h3>Modern Library</h3>
+      <p>Extensive digital and physical resources available for students and researchers.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-chalkboard-teacher"></i>
+      <h3>Smart Classrooms</h3>
+      <p>State-of-the-art classrooms equipped with latest audio-visual tools.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-laptop-code"></i>
+      <h3>Online Learning</h3>
+      <p>Flexible e-learning platforms with interactive content and courses.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-user-md"></i>
+      <h3>Student Counseling</h3>
+      <p>Dedicated support for mental health, academics, and career guidance.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-bus"></i>
+      <h3>Hostel & Transport</h3>
+      <p>Well-maintained hostels and efficient transport services for convenience.</p>
+    </div>
+    <div class="service-box">
+      <i class="fas fa-running"></i>
+      <h3>Sports & Culture</h3>
+      <p>Facilities and events for holistic development beyond academics.</p>
+    </div>
+  </section>  <footer>
+    <p>© 2025 Andhra University. Designed with ❤️ by Lavanya</p>
+  </footer>
+</body>
+</html>
